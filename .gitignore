@@ -1,0 +1,11 @@
+.env
+.venv/
+venv/
+.packages/
+__pycache__/
+*.py[cod]
+*.log
+cookies.txt
+.pytest_cache/
+downloads/
+data/
